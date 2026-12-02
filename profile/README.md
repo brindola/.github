@@ -39,6 +39,8 @@
 
 [Restaurants](https://brindola.com/en/for/restaurant/) · [Cafés](https://brindola.com/en/for/cafe/) · [Bars](https://brindola.com/en/for/bar/) · [Pizzerias](https://brindola.com/en/for/pizzeria/) · [Take-away](https://brindola.com/en/for/takeaway/) · [Dark kitchens](https://brindola.com/en/for/dark-kitchen/) · [Bakeries](https://brindola.com/en/for/bakery/) · [Tea houses](https://brindola.com/en/for/tea-house/) · [Shops](https://brindola.com/en/for/shop/) · [Salons](https://brindola.com/en/for/salon/)
 
+Each one has a short film of Brindola at work: watch them from the [tour](https://brindola.com/en/tour/) or on [YouTube](https://www.youtube.com/@brindola).
+
 ## For restaurant groups
 
 Several venues, several brands, one menu published to every venue: **[Brindola Backoffice](https://brindola.com/en/backoffice/)** runs the group — the catalog, staff and rotas with checklists on a phone, reports across venues, shared customers and loyalty, central purchasing — while each venue keeps trading on its own, offline included. It is available on any plan, priced per connected venue, and set up with you; a group with a backoffice of its own connects it through Brindola's documented sync protocol instead. [Brindola for groups and enterprises](https://brindola.com/en/partners/).
